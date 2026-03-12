@@ -1,0 +1,10 @@
+yfinance
+curl_cffi
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+arch
+jupyter
