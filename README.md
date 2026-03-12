@@ -28,7 +28,8 @@ Two CSV files are included:
 - `data/SPY_raw.csv` — raw OHLCV data
 - `data/features.csv` — engineered feature matrix
 ---
-`markdown
+
+
 ## Project Structure
 text
 PQP/
@@ -48,6 +49,7 @@ PQP/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+
 ---
 
 ## Methodology
